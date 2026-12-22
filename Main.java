@@ -3,5 +3,8 @@ public class Main {
         System.out.println("Hello World");
         System.out.println("Test Passed - Jenkins pipeline");
         System.out.println("Test Passed - Jenkins pinggy webhook");
+        int x =10;
+        int u = 100;
+        System.out.println(" "+(x+u));
     }
 }
