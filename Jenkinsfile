@@ -6,7 +6,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Compiling Java program'
-                sh 'javac Main.java'
+                sh 'javac --release 25 Main.java'
             }
         }
 
