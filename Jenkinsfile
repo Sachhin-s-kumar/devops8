@@ -13,7 +13,7 @@ pipeline {
         stage('Test') {
             steps {
                 echo 'Running Java program'
-                sh 'java example'
+                sh 'java Main'
             }
         }
     }
