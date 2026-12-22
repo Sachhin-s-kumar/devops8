@@ -6,5 +6,6 @@ public class Main {
         int x =10;
         int u = 100;
         System.out.println(" "+(x+u));
+        System.out.,println("Pushan is a boy ");
     }
 }
